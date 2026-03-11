@@ -1,0 +1,13 @@
+{
+  "name": "sre-agent-plugin-creator",
+  "description": "Create Azure SRE Agent plugins that integrate third-party MCP servers",
+  "version": "1.0.0",
+  "skills": "./skills/",
+  "author": {
+    "name": "Dheeraj Bandaru"
+  },
+  "homepage": "https://github.com/BandaruDheeraj/sre-agent-plugin-creator",
+  "repository": "https://github.com/BandaruDheeraj/sre-agent-plugin-creator",
+  "license": "MIT",
+  "keywords": ["azure", "sre-agent", "mcp", "plugins", "observability", "incident-management"]
+}
